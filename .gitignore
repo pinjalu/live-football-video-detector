@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+node_modules/
+.DS_Store
+*.log
+
+# Large sample/output videos excluded from repo
+clipmin1.mp4
+output_tracked.mp4
